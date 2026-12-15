@@ -17,5 +17,5 @@
  - Sentient Classifier
  - AI chatbot
 # Contact
-  - kancanasahithya@gmail.com
+  - https://github.com/Sahithya2001
   - kancanasahithya@gmail.com
